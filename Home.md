@@ -1,1 +1,1 @@
-Welcome to the CMSC495 wiki!
+Welcome to the Employee Timesheet Management System (ETMS) project wiki!
